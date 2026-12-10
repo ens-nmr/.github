@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: >-
+        The command, script or input files that trigger the problem. Keep example
+        files small, and don't attach unpublished data you can't share.
+      placeholder: |
+        1. Run `...`
+        2. With the input `...`
+        3. See the error
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error message or output
+      description: Paste the full error or traceback. It is formatted as code automatically.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Program version (e.g. `chemex --version`) or the git commit you used.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and Python version.
+      placeholder: macOS 15, Python 3.14
